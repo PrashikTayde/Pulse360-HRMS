@@ -1,0 +1,18 @@
+
+# Eclipse generated build output
+/build/
+/bin/
+
+# Java compiled files
+*.class
+
+# Eclipse workspace metadata
+.metadata/
+.settings/org.eclipse.core.resources.prefs
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
